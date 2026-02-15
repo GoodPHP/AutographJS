@@ -1,0 +1,6 @@
+*.ts
+*.tsx
+!dist/**
+tsconfig.build.json
+tsup.config.ts
+.npmignore

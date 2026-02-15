@@ -1,0 +1,81 @@
+{
+  "name": "autographjs",
+  "version": "1.0.1",
+  "description": "Lightweight, TypeScript-first, framework-agnostic signature capture library",
+  "author": "DevFuture",
+  "license": "BSD-3-Clause",
+  "keywords": [
+    "signature",
+    "canvas",
+    "drawing",
+    "signature-pad",
+    "esignature",
+    "react",
+    "vue",
+    "typescript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GoodPHP/AutographJS"
+  },
+  "homepage": "https://autographjs.top",
+  "bugs": {
+    "url": "https://github.com/GoodPHP/AutographJS/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "import": "./dist/react.js",
+      "require": "./dist/react.cjs"
+    },
+    "./vue": {
+      "types": "./dist/vue.d.ts",
+      "import": "./dist/vue.js",
+      "require": "./dist/vue.cjs"
+    },
+    "./types": {
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "clean": "rimraf dist .turbo .cache *.tsbuildinfo",
+    "build": "npm run clean && tsup && node scripts/add-banner.mjs && rimraf dist/*.d.cts",
+    "dev": "tsup --watch --onSuccess \"node scripts/add-banner.mjs && rimraf dist/*.d.cts\"",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-dom": ">=16.8.0",
+    "vue": ">=3.3.0"
+  },
+  "peerDependenciesMeta": {
+    "react": { "optional": true },
+    "react-dom": { "optional": true },
+    "vue": { "optional": true }
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0",
+    "rimraf": "^6.0.1",
+    "vue": "^3.5.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "@types/react": "^18.0.0"
+  },
+  "sideEffects": false
+}
