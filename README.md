@@ -2,6 +2,12 @@
 
 Lightweight, TypeScript-first, framework-agnostic signature capture library.
 
+### Example
+
+![AutographJS example](https://autographjs.top/example.png)
+
+Website: https://autographjs.top
+
 ## Project Structure
 
 ```text
@@ -34,6 +40,7 @@ npm run clean    # remove build artifacts
 ```
 
 ## Usage
+
 
 ### Vanilla JavaScript
 
